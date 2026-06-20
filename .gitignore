@@ -1,0 +1,14 @@
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Claude Code local settings
+.claude/
+
+# Internal / not part of the site
+website-one-shot-prompt.md
+reference/
+
+# Original source video (the site uses the copy at media/header.mp4)
+Header Video/
